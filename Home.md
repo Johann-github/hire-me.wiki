@@ -1,4 +1,4 @@
-# # ### hire-me Wiki
+# hire-me Wiki
 Welcome. This wiki covers everything you need to know about the hire-me skill for Claude.
 ## What is this?
 hire-me is a Claude skill that writes job applications for you. You set up a profile once with your work history, education, and a short personality questionnaire. Then you paste a job posting URL, and the skill generates a cover letter, resume, application email, and a short message for online portals. Everything comes out as editable Word files.
