@@ -13,7 +13,7 @@ The skill handles formatting for different countries (German DIN 5008, US cover 
 ### [Canva Integration](https://github.com/Johann-github/hire-me/wiki/Canva-Integration) - Using Canva instead of Word
 ### [FAQ](https://github.com/Johann-github/hire-me/wiki/FAQ) - Common questions
 ## Requirements
-Claude with skill support (Claude.ai or Claude Code)
-The docx skill (built-in) for Word document creation
-The humanizer skill (user skill, optional but recommended) for natural-sounding text
-Canva MCP server (optional) if you want Canva output instead of Word
+* Claude with skill support (Claude.ai or Claude Code)
+* The docx skill (built-in) for Word document creation
+* The humanizer skill (user skill, optional but recommended) for natural-sounding text
+* Canva MCP server (optional) if you want Canva output instead of Word
