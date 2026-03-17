@@ -15,5 +15,5 @@ The skill handles formatting for different countries (German DIN 5008, US cover 
 ## Requirements
 * Claude with skill support (Claude.ai or Claude Code)
 * The docx skill (built-in) for Word document creation
-* The humanizer skill (user skill, optional but recommended) for natural-sounding text
+* The [humanizer skill](https://github.com/blader/humanizer) (user skill, optional but recommended) for natural-sounding text
 * Canva MCP server (optional) if you want Canva output instead of Word
