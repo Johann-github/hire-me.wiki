@@ -4,7 +4,7 @@ Welcome. This wiki covers everything you need to know about the hire-me skill fo
 hire-me is a Claude skill that writes job applications for you. You set up a profile once with your work history, education, and a short personality questionnaire. Then you paste a job posting URL, and the skill generates a cover letter, resume, application email, and a short message for online portals. Everything comes out as editable Word files.
 The skill handles formatting for different countries (German DIN 5008, US cover letter, UK CV, French lettre de motivation, and others), picks the right language, and adjusts tone based on your personality profile. It also figures out what kind of applicant you are and changes its strategy accordingly.
 ## Pages
-### Getting Started - Installation and first use
+### [Getting Started](https://github.com/Johann-github/hire-me/wiki/Getting-Started) - Installation and first use
 ### Profile System - How the profile works, what data is stored
 ### Applicant Archetypes - The five applicant types and their strategies
 ### Country Formats - Which format is used where
