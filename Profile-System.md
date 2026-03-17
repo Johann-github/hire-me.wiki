@@ -16,7 +16,7 @@ For graduates and tech applicants. Stores academic projects, personal projects, 
 ### Skills
 Technical skills, languages with proficiency level, and driver's license if relevant.
 ### Personality
-The results of the personality questionnaire. Communication preference (written vs. verbal), work style (solo vs. team), presentation comfort, planning style, focus type, deadline behavior. Plus your self-described strengths, what colleagues would say about you, and what you find challenging. See Personality Analysis for how this shapes the output.
+The results of the personality questionnaire. Communication preference (written vs. verbal), work style (solo vs. team), presentation comfort, planning style, focus type, deadline behavior. Plus your self-described strengths, what colleagues would say about you, and what you find challenging. See [Personality Analysis](https://github.com/Johann-github/hire-me/wiki/Personality-Analysis) for how this shapes the output.
 ### Career context
 Why you're looking for a new job, what kind of move this is (advancement, career change, relocation, reentry, first job), and any employment gaps with their reasons. This feeds directly into how the cover letter addresses your situation.
 ### Application preferences
